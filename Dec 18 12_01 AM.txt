@@ -1,0 +1,22 @@
+I need a java task management system code. The application should have main to controller to service to DAO flow. It can also have general util classes if needed.
+
+The Main should read display the menu driven options to choose. 1. Fetch tasks from CSV and write to DB. 2. Exit
+
+There can be multiple files within a folder. We must iterate through each file, if no errors are found in the file, then first we write to DB and after that we move it to processed CSV. If any error is present in the CSV, then we should move it to errors folder.
+
+The files are actually from external folder in D drive. This is done as a Maven project with sql jdbc connectivity thing. We are using application.properties to fetch CSV file folders and db.properties for url root password details.
+
+All the Exceptions be thrown to Controller and handled perfectly. Please do custom exceptions as well.
+
+The files should pass all validation checks and it should be able to handle all negative scenarios as well.
+
+Please explain to me your understanding and if I say yes, please proceed with code generation
+
+
+TaskId Title Description Date IsCompleted are the 5 columns.
+
+MySQL
+
+Duplicate task ids cannot happen, if the same task id comes with a change, say eg. Status changed, then we should update it it in db.
+
+Batch based if possible yes
